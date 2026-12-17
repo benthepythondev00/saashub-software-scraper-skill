@@ -21,7 +21,7 @@
 - The bundled CLI drops navigation rows by default, strips rank prefixes, supports `--contains`, `--include-navigation` and `--dry-run`
 - Bundled CLI: `skills/saashub-software-scraper/scripts/query_saashub.py` (standard library only)
 - Pricing: $0.003 per returned result plus $0.00005 Actor Start on the Apify Free plan at 512 MB; $0.0027 per result on Bronze, $0.00255 on Silver, $0.0024 on Gold, $0.00225 on Platinum and $0.0021 on Diamond
-- Worst-case cap: `unique_URLs * maxResults * $0.003 + $0.00005` at 512 MB on Free; 300 results is $0.90005, 200 results is $0.60005, 3 results is $0.00905
+- Worst-case cap passed as `maxTotalChargeUsd`: `unique_URLs * maxResults * $0.003 + $0.00005` at 512 MB on Free; 300 results is $0.90005, 200 results is $0.60005, 3 results is $0.00905
 - An empty run pushes one `{"status": "no_results", ...}` row and ends SUCCEEDED
 - SaaSHub lists and stats are published under CC BY-SA 4.0; credit SaaSHub and keep the source URL
 
