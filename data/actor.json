@@ -1,0 +1,46 @@
+{
+  "actor": "benthepythondev/saashub-software-scraper",
+  "actor_id": "BZyHAuKeBE6CYnwHG",
+  "name": "saashub-software-scraper",
+  "title": "SaaSHub Software Scraper - SaaS Directory Data",
+  "description": "Scrape SaaSHub software directory pages and extract software names, URLs, descriptions and alternative-product discovery data.",
+  "categories": [
+    "BUSINESS",
+    "LEAD_GENERATION",
+    "SEO_TOOLS"
+  ],
+  "store_url": "https://apify.com/benthepythondev/saashub-software-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/saashub-software-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/saashub-software-scraper",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "tiers_usd": {
+        "FREE": 5e-05,
+        "BRONZE": 4.5e-05,
+        "SILVER": 4.25e-05,
+        "GOLD": 4e-05
+      },
+      "title": "Actor Start",
+      "one_time": true
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.003,
+      "tiers_usd": {
+        "FREE": 0.003,
+        "BRONZE": 0.0027,
+        "SILVER": 0.00255,
+        "GOLD": 0.0024
+      },
+      "title": "result",
+      "one_time": false
+    }
+  ],
+  "stats": {
+    "total_runs": 164,
+    "total_users": 6
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~saashub-software-scraper"
+}

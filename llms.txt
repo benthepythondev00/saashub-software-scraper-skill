@@ -1,0 +1,38 @@
+# SaaSHub Software Scraper Agent Skill
+
+> Portable SKILL.md skill for extracting software listings, product URLs and alternative-product discovery rows from SaaSHub category, best-of and alternatives pages through the SaaSHub Software Scraper Apify Actor.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/saashub-software-scraper-skill --skill saashub-software-scraper -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/saashub-software-scraper-skill/main/skills/saashub-software-scraper/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/saashub-software-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/saashub-software-scraper
+- Markdown twin: https://apify.com/benthepythondev/saashub-software-scraper.md
+
+## What it does
+
+- Inputs: `searchUrls` (up to 50 public SaaSHub URLs, default `https://www.saashub.com/best-crm-software`) and `maxResults` (1-1000 per URL, Store default 3, blank falls back to 50)
+- Returns JSON rows: `source`, `kind`, `index`, `title`, `url`, `description`, `input_url`, `source_url`
+- Raw HTML rows omit `company` and `raw`; those keys appear only on structured JSON or JSON-LD pages
+- SaaSHub navigation rows arrive first because the Actor include pattern `.com/` matches every `saashub.com` URL; live pages checked 2026-12-17 had 238 to 264 raw rows and the first software card at index 160 to 173
+- Default `maxResults: 3` returns only navigation rows (seen in live run `XJSufW7aWPEr57YgL` on 2026-11-28); use `maxResults: 200` for ranked cards or `300` for the whole page
+- Ranked cards appear twice, as a SaaSHub `/<slug>-alternatives` link and a vendor URL; the bundled CLI merges them and adds `saashub_url`, `vendor_url` and `slug`
+- The bundled CLI drops navigation rows by default, strips rank prefixes, supports `--contains`, `--include-navigation` and `--dry-run`
+- Bundled CLI: `skills/saashub-software-scraper/scripts/query_saashub.py` (standard library only)
+- Pricing: $0.003 per returned result plus $0.00005 Actor Start on the Apify Free plan at 512 MB; $0.0027 per result on Bronze, $0.00255 on Silver, $0.0024 on Gold, $0.00225 on Platinum and $0.0021 on Diamond
+- Worst-case cap: `unique_URLs * maxResults * $0.003 + $0.00005` at 512 MB on Free; 300 results is $0.90005, 200 results is $0.60005, 3 results is $0.00905
+- An empty run pushes one `{"status": "no_results", ...}` row and ends SUCCEEDED
+- SaaSHub lists and stats are published under CC BY-SA 4.0; credit SaaSHub and keep the source URL
+
+## Reference
+
+- Actor inputs and cost: https://raw.githubusercontent.com/benthepythondev00/saashub-software-scraper-skill/main/skills/saashub-software-scraper/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/saashub-software-scraper-skill/main/skills/saashub-software-scraper/references/output-fields.md
+- SaaSHub page behavior: https://raw.githubusercontent.com/benthepythondev00/saashub-software-scraper-skill/main/skills/saashub-software-scraper/references/saashub-pages.md
+- Example inputs and rows: https://raw.githubusercontent.com/benthepythondev00/saashub-software-scraper-skill/main/skills/saashub-software-scraper/examples/real-page-product-rows.json
+- Repository: https://github.com/benthepythondev00/saashub-software-scraper-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev

@@ -1,0 +1,32 @@
+[
+  {
+    "source": "saashub-software-scraper",
+    "kind": "software",
+    "index": 1,
+    "title": "Startups",
+    "url": "https://www.saashub.com/startups",
+    "description": "Software Alternatives & Startups Register | Login",
+    "input_url": "https://www.saashub.com/best-crm-software",
+    "source_url": "https://www.saashub.com/best-crm-software"
+  },
+  {
+    "source": "saashub-software-scraper",
+    "kind": "software",
+    "index": 2,
+    "title": "Register",
+    "url": "https://www.saashub.com/register",
+    "description": "Software Alternatives & Startups Register | Login",
+    "input_url": "https://www.saashub.com/best-crm-software",
+    "source_url": "https://www.saashub.com/best-crm-software"
+  },
+  {
+    "source": "saashub-software-scraper",
+    "kind": "software",
+    "index": 3,
+    "title": "SaaSHub Weekly",
+    "url": "https://www.saashub.com/newsletter",
+    "description": "SaaSHub Weekly Tools & Categories /submit/list Our free tool that helps you to promote your product. /experts Experts Become an expert and promote your product. /startups Startups List your product to our Startup Directory. https://chrome.google.com/webstore/detail/alternative-to-by-saashub/bfllfmelefabahclnehpdocekedapcbj Extension Find product alternatives by the click of a button. Browse Categories eCommerce Project Management Productivity Monitoring Tools CRM Marketing Platform Developer Tools Design Tools Communication Finance Education HR eCommerce eCommerce Platform eCommerce Tools Online Marketplace Shopping Inventory Management Web Online Shopping Fashion Classifieds Ads Shipping and Tracking Classifieds Shipping Project Management Governance, Risk And Compliance Workflow Automation Field Service Management Construction Spreadsheets Work Collaboration Construction Project Management Construction Management Document Management System BPM Energy And Utilities Vertical Software Agile Project Management Productivity Office & Productivity Email Events Slack Books Transcription Time Management Team Collaboration Business Productivity Digital Whiteboard Calendar And Scheduling Meetings Monitoring Tools Security & Privacy Data Integration Website Monitoring Personalization Uptime Monitoring Data Cleansing Device Management Simulation Software Command Line Tools IT Asset Management Incident Management Application Performance Monitoring CRM Sales ERP Accounting Lead Generation",
+    "input_url": "https://www.saashub.com/best-crm-software",
+    "source_url": "https://www.saashub.com/best-crm-software"
+  }
+]
