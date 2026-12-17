@@ -15,7 +15,7 @@
 - Inputs: `searchUrls` (up to 50 public SaaSHub URLs, default `https://www.saashub.com/best-crm-software`) and `maxResults` (1-1000 per URL, Store default 3, blank falls back to 50)
 - Returns JSON rows: `source`, `kind`, `index`, `title`, `url`, `description`, `input_url`, `source_url`
 - Raw HTML rows omit `company` and `raw`; those keys appear only on structured JSON or JSON-LD pages
-- SaaSHub navigation rows arrive first because the Actor include pattern `.com/` matches every `saashub.com` URL; live pages checked 2026-12-17 had 238 to 264 raw rows and the first software card at index 160 to 173
+- SaaSHub navigation rows arrive first because the Actor include pattern `.com/` matches every `saashub.com` URL; live pages checked 2026-12-17 had 238 to 264 raw rows and the first software card at index 160 to 173 (index 172 on `/best-crm-software`, index 160 on alternatives pages)
 - Default `maxResults: 3` returns only navigation rows (seen in live run `XJSufW7aWPEr57YgL` on 2026-11-28); use `maxResults: 200` for ranked cards or `300` for the whole page
 - Ranked cards appear twice, as a SaaSHub `/<slug>-alternatives` link and a vendor URL; the bundled CLI merges them and adds `saashub_url`, `vendor_url` and `slug`
 - The bundled CLI drops navigation rows by default, strips rank prefixes, supports `--contains`, `--include-navigation` and `--dry-run`
